@@ -1,0 +1,39 @@
+# ──── Server ────
+PORT=5173
+JWT_SECRET=change_me_in_production_2026
+APP_URL=http://localhost:5173
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/sahyogcare
+
+# ──── Payment gateways ────
+APINEPAL_API_URL=https://apinepal.com/v2
+APINEPAL_SECRET_KEY=
+APINEPAL_WEBHOOK_SECRET=
+PAYMENT_DEMO=true
+WHATSAPP_ENABLED=TRUE
+WHATSAPP_PHONE_NUMBER_ID=9800733052
+WHATSAPP_ACCESS_TOKEN=
+WHATSAPP_GRAPH_API_VERSION=
+WHATSAPP_TEMPLATE_NAME=sahyogcare_status_update
+WHATSAPP_TEMPLATE_LANGUAGE=en_US
+
+# eSewa (ePay v2 sandbox)
+ESEWA_MERCHANT=EPAYTEST
+ESEWA_SECRET=8gBm/:&EnhH.1/q
+ESEWA_URL=https://rc-epay.esewa.com.np/api/epay/main/v2/form
+ESEWA_VERIFY=https://rc-epay.esewa.com.np/api/epay/transaction/status/
+
+# Khalti (ePayment v2 sandbox)
+KHALTI_PUBLIC=
+KHALTI_SECRET=
+KHALTI_URL=https://dev.khalti.com/api/v2/epayment/initiate/
+KHALTI_LOOKUP=https://dev.khalti.com/api/v2/epayment/lookup/
+
+# Fonepay merchant settings (local demo enabled above).
+FONEPAY_MERCHANT=
+FONEPAY_SECRET=
+FONEPAY_URL=https://dev-client.fonepay.com/api/merchantRequest
+FONEPAY_VERIFY=https://dev-client.fonepay.com/api/merchantRequest/verification
+
+# ──── Frontend ────
+VITE_API_URL=http://localhost:5173
+
